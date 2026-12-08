@@ -41,7 +41,7 @@ If you are a hubber and are interested in shipping new commands for the CLI, che
 
 For additional macOS packages and installers, see [community-supported docs](docs/install_macos.md#community-unofficial)
 
-### [Linux & Unix](docs/install_linux.md)
+# [Linux & Unix](docs/install_linux.md)
 
 - [Debian, Raspberry Pi, Ubuntu](docs/install_linux.md#debian)
 - [Amazon Linux, CentOS, Fedora, openSUSE, RHEL, SUSE](docs/install_linux.md#rpm)
@@ -91,10 +91,8 @@ There are two common ways to verify a downloaded release, depending on whether `
   ```shell
   $ gh at verify -R cli/cli gh_2.62.0_macOS_arm64.zip
   Loaded digest sha256:fdb77f31b8a6dd23c3fd858758d692a45f7fc76383e37d475bdcae038df92afc for file://gh_2.62.0_macOS_arm64.zip
-  Loaded 1 attestation from GitHub API
-  ✓ Verification succeeded!
-
-  sha256:fdb77f31b8a6dd23c3fd858758d692a45f7fc76383e37d475bdcae038df92afc was attested by:
+  Loaded 
+e37d475bdcae038df92afc was attested by:
   REPO     PREDICATE_TYPE                  WORKFLOW
   cli/cli  https://slsa.dev/provenance/v1  .github/workflows/deployment.yml@refs/heads/trunk
   ```
